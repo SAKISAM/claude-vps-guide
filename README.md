@@ -30,6 +30,5 @@
 - 仅连接自己的设备，或得到所有者明确授权的服务器。密码、验证码、SSH 私钥、令牌、配对链接和二维码都留在本人控制的界面。登录时暂停 Agent 观察和录屏。
 - 按实际使用地核对服务资格，遵守服务条款和用量限制。固定工作环境无法保证账号不受限；遇到停用提示，请本人从官方渠道申诉。[支持地区](https://www.anthropic.com/legal/supported-regions) · [服务条款](https://www.anthropic.com/legal/consumer-terms) · [申诉入口](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals)
 - Orca 和远程桌面通过受控私网访问。验收时，在同一会话完成一个真实的小任务，关闭电脑上的客户端，再打开并找到刚才的回复和产物。[Orca 远程服务器说明](https://orca.dev/docs/remote-servers)
-- 欢迎直接分享本仓库链接。向导参考 B 站「开水庆余年」的《Mac 使用 VPS 上的 Claude Code 图文配置教程》，以新的交互流程编写。原教程 PDF、截图及第三方材料的转载与再分发请另向权利人取得授权。
-
+- 欢迎直接分享本仓库链接。
 已验证 Skill 格式和五个模拟对话场景。真实服务器部署效果需在自己的设备上按向导逐项验收。
